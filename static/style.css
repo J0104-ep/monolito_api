@@ -1,0 +1,130 @@
+/* ====== Estilos generales ====== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: #f5f5f5;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* ====== Contenedor de tarjetas ====== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 10px;
+}
+
+/* ====== Tarjetas ====== */
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: transform 0.25s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.card h2 {
+    margin: 0 0 10px;
+    font-size: 22px;
+    color: #222;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.4;
+}
+
+/* ====== Botones ====== */
+.btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 8px 14px;
+    background: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: background 0.2s ease-in-out;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+/* ====== Barra de acciones ====== */
+.acciones {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.acciones input {
+    padding: 8px;
+    width: 260px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.acciones button {
+    padding: 8px 14px;
+    margin-left: 8px;
+    border: none;
+    background: #28a745;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s ease-in-out;
+}
+
+.acciones button:hover {
+    background: #218838;
+}
+
+.acciones .btn {
+    margin-left: 10px;
+    background: #17a2b8;
+}
+
+.acciones .btn:hover {
+    background: #117a8b;
+}
+/* ====== Imagen principal de la ciudad ====== */
+.city-image {
+    width: 90%;          /* ancho relativo */
+    max-width: 800px;    /* ancho máximo */
+    height: 350px;       /* altura fija */
+    object-fit: cover;   /* recorta sin deformar */
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    margin: 20px auto;
+    display: block;
+}
+
+/* ====== Imágenes de las tarjetas (lugares turísticos) ====== */
+.card img {
+    width: 100%;
+    height: 220px;       /* altura fija para uniformidad */
+    object-fit: cover;   /* recorta manteniendo proporción */
+    border-radius: 10px 10px 0 0;
+}
